@@ -14,9 +14,10 @@ You can reach me on [LinkedIn](https://www.linkedin.com/in/yusuf-suat-babacan).
 
 - **[RepoMagpie](https://github.com/Varshavia/RepoMagpie)** [![GitHub stars](https://img.shields.io/github/stars/Varshavia/RepoMagpie?style=flat&color=gold)](https://github.com/Varshavia/RepoMagpie) - Remember why you dropped a package: your coding agent checks before installing it again.
 
-#### Formal mathematics (Lean 4)
+#### Mathematics (Lean 4 and computer-assisted)
 
 - **[erdos947-1190-mirsky-newman](https://github.com/Varshavia/erdos947-1190-mirsky-newman)** - A Lean 4 / Mathlib proof of the Mirsky–Newman theorem (no exact covering system has distinct moduli), proving Erdős problem 947 and a variant of 1190 exactly as stated in google-deepmind/formal-conjectures. Comparator-checked, registered in the [Palomar registry](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000024) (PALOMAR-2026-11-27-000024) and linked from formal-conjectures ([#8565](https://github.com/google-deepmind/formal-conjectures/pull/8565)).
+- **[erdos1066-lower](https://github.com/Varshavia/erdos1066-lower)** - Computer-assisted work on the lower bound of Erdős problem #1066 (independence ratio of penny graphs): an independent re-derivation of the 6/23 case analysis (all 640 strip cases), and a study of the 5/19 case (182/192 cases closed, a certified break-angle bound, and an obstruction analysis for the remaining 10).
 - **[formal-conjectures](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3AVarshavia)** - Lean proofs of solved variants of Erdős problems 318, 395, 499, 619, 1008 and 1148 (in review).
 
 #### Private projects
